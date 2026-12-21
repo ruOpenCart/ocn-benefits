@@ -2,7 +2,8 @@
   "name": "OCN: Benefits",
   "description": "Преимущества магазина и условия покупки для OpenCart 4.1: карточки с иконками и своими картинками, переводы и ссылки, число колонок для каждого размера экрана. Работает со штатной темой и с AI Simple, без jQuery.",
   "code": "ocn_benefits",
-  "version": "1.0.0",
+  "version": "1.0.1-beta.1",
+  "ocn_schema": {"format": 1, "from": ["1.0.0"], "tables": []},
   "author": "OCN",
   "link": "https://github.com/ruOpenCart/ocn-benefits",
   "compatibility": {
